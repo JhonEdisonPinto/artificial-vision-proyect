@@ -1,0 +1,86 @@
+{
+  "diagnose": {
+    "linear probe (ImageNet congelado)": [
+      1.0,
+      0.0
+    ],
+    "fine-tuned, foto completa": [
+      0.9631868131868133,
+      0.0460883889571665
+    ],
+    "fine-tuned, solo centro": [
+      0.9637362637362639,
+      0.039138469930787075
+    ],
+    "fine-tuned, SIN centro (solo fondo)": [
+      0.5421294541984196,
+      0.07783768505168938
+    ],
+    "azar (clase mayoritaria)": [
+      0.29739870601939566,
+      0.016030972444853245
+    ]
+  },
+  "externas": {
+    "exp_all_s": {
+      "prefix": "exp_all_s",
+      "n": 84,
+      "acc_mean": 0.34523809523809523,
+      "acc_std": 0.028171808490950554,
+      "por_alimento": {
+        "arroz": 0.44,
+        "frijol": 0.18,
+        "huevo": 0.44,
+        "platano": 0.3,
+        "pollo": 0.3466666666666667,
+        "zanahoria": 0.4421052631578947
+      },
+      "por_textura": {
+        "normal": 0.3050847457627119,
+        "pure": 0.28,
+        "triturado": 0.5,
+        "picado": 0.64
+      }
+    },
+    "aug_all_s": {
+      "prefix": "aug_all_s",
+      "n": 84,
+      "acc_mean": 0.35,
+      "acc_std": 0.04298921448873283,
+      "por_alimento": {
+        "arroz": 0.32,
+        "frijol": 0.19,
+        "huevo": 0.58,
+        "platano": 0.24,
+        "pollo": 0.30666666666666664,
+        "zanahoria": 0.5052631578947369
+      },
+      "por_textura": {
+        "normal": 0.3050847457627119,
+        "pure": 0.3,
+        "triturado": 0.54,
+        "picado": 0.6
+      }
+    },
+    "scratch_all_s": {
+      "prefix": "scratch_all_s",
+      "n": 84,
+      "acc_mean": 0.24761904761904763,
+      "acc_std": 0.05397992404168874,
+      "por_alimento": {
+        "arroz": 0.14,
+        "frijol": 0.39,
+        "huevo": 0.4,
+        "platano": 0.02,
+        "pollo": 0.13333333333333333,
+        "zanahoria": 0.28421052631578947
+      },
+      "por_textura": {
+        "normal": 0.22033898305084745,
+        "pure": 0.28,
+        "triturado": 0.36,
+        "picado": 0.28
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "run_name": "aug_normal_s4",
+  "epochs": 12,
+  "batch": 16,
+  "size": 224,
+  "lr": 0.0003,
+  "freeze_epochs": 1,
+  "tex_weight": 0.0,
+  "workers": 6,
+  "seed": 4,
+  "resume": false,
+  "split_seed": 4,
+  "train_textures": [
+    "normal"
+  ],
+  "use_aug": true,
+  "shuffle_labels": false
+}

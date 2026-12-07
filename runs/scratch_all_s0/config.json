@@ -1,0 +1,17 @@
+{
+  "run_name": "scratch_all_s0",
+  "epochs": 40,
+  "batch": 16,
+  "size": 224,
+  "lr": 0.001,
+  "freeze_epochs": 0,
+  "tex_weight": 0.5,
+  "workers": 6,
+  "seed": 0,
+  "resume": false,
+  "split_seed": 0,
+  "train_textures": null,
+  "arch": "scratch",
+  "use_aug": true,
+  "shuffle_labels": false
+}

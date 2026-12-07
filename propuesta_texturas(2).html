@@ -1,0 +1,293 @@
+<title>Dataset de Texturas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: columna de lectura de 880px, secciones separadas por espacio, tablas y la matriz alimento×textura como elementos centrales */
+:root{
+  --bg:#f3f6f5; --surface:#ffffff; --fg:#17262b; --muted:#5b6f74; --line:#d5dfdd;
+  --accent:#0f6f73; --accent-soft:#d8ecea; --warn:#a4561b; --warn-soft:#f6e6d6;
+  --t1:#e3ecdf; --t2:#cfe3cf; --t3:#a9d0bd; --t4:#6fb3a6;
+  --font-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --font-body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1a1d; --surface:#16252a; --fg:#e3eeec; --muted:#93a9ad; --line:#28393e;
+  --accent:#58c3c3; --accent-soft:#17383b; --warn:#e5a26a; --warn-soft:#3a2a1a;
+  --t1:#2a3c33; --t2:#2f4a3c; --t3:#2f5c4c; --t4:#2f7468; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1a1d; --surface:#16252a; --fg:#e3eeec; --muted:#93a9ad; --line:#28393e;
+  --accent:#58c3c3; --accent-soft:#17383b; --warn:#e5a26a; --warn-soft:#3a2a1a;
+  --t1:#2a3c33; --t2:#2f4a3c; --t3:#2f5c4c; --t4:#2f7468; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:17px;line-height:1.6;padding-inline:20px;padding-block:0 64px}
+.wrap{max-width:880px;margin-inline:auto}
+h1,h2,h3{font-family:var(--font-display);line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2rem,5vw,3.1rem);font-weight:700;letter-spacing:-.02em}
+h2{font-size:1.65rem;font-weight:700;letter-spacing:-.01em;margin-bottom:16px}
+h3{font-size:1.1rem;font-weight:500;margin:24px 0 8px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:3px}
+code,.mono{font-family:var(--font-mono);font-size:.86em}
+code{background:var(--accent-soft);padding:1px 6px;border-radius:4px}
+
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-inline:-20px;padding-inline:20px}
+nav .in{max-width:880px;margin-inline:auto;display:flex;gap:4px 18px;overflow-x:auto;padding-block:10px;font-family:var(--font-mono);font-size:.78rem;white-space:nowrap}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--accent)}
+
+header{padding-block:52px 28px}
+.eyebrow{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.2rem;color:var(--muted);margin-top:16px}
+.q{margin-top:22px;padding:16px 20px;background:var(--accent-soft);border-radius:8px;font-family:var(--font-display);font-size:1.15rem;font-weight:500;max-width:68ch}
+
+section{padding-block:36px;border-top:1px solid var(--line)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--font-mono);font-weight:500;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.total td{font-weight:600;border-bottom:0}
+
+.stats{display:flex;flex-wrap:wrap;gap:12px 36px;margin:4px 0 20px}
+.stat{min-width:0}
+.stat b{display:block;font-family:var(--font-display);font-size:2.2rem;line-height:1;font-variant-numeric:tabular-nums}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* escala IDDSI */
+.scale{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-radius:8px;overflow:hidden;margin:6px 0 4px;border:1px solid var(--line)}
+.scale div{padding:14px 14px 16px;min-width:0}
+.scale .a{background:var(--t1)}.scale .b{background:var(--t2)}.scale .c{background:var(--t3)}.scale .d{background:var(--t4)}
+.scale small{display:block;font-family:var(--font-mono);font-size:.72rem;color:var(--muted);color:color-mix(in srgb,var(--fg) 70%,transparent)}
+.scale strong{display:block;font-family:var(--font-display);font-size:1.15rem;margin:2px 0}
+.scale span{font-size:.85rem;line-height:1.35;display:block}
+@media (max-width:620px){.scale{grid-template-columns:1fr 1fr}}
+
+/* matriz */
+.matrix{display:grid;grid-template-columns:minmax(110px,1.3fr) repeat(4,1fr);gap:3px;font-size:.88rem;min-width:520px}
+.matrix .h{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);padding:4px 6px}
+.matrix .f{padding:7px 6px;font-weight:600}
+.matrix .c{padding:7px 6px;border-radius:4px;text-align:center;font-family:var(--font-mono);font-size:.78rem;font-variant-numeric:tabular-nums}
+.c.a{background:var(--t1)}.c.b{background:var(--t2)}.c.c3{background:var(--t3)}.c.d{background:var(--t4)}
+.note{font-size:.88rem;color:var(--muted)}
+
+ol.steps,ul.plain{padding-left:1.25em;margin:0 0 12px;max-width:68ch}
+ol.steps li,ul.plain li{margin-bottom:6px}
+pre{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px 16px;overflow-x:auto;font-family:var(--font-mono);font-size:.82rem;line-height:1.55;margin:8px 0 14px}
+
+.callout{background:var(--warn-soft);border-radius:8px;padding:14px 18px;max-width:68ch;margin:14px 0}
+.callout b{color:var(--warn)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.cols>*{min-width:0}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.panel h3{margin-top:0}
+
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.timeline>div{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px 16px;min-width:0}
+.timeline .mono{color:var(--accent);display:block;margin-bottom:4px}
+@media (max-width:700px){.timeline{grid-template-columns:1fr 1fr}}
+@media (max-width:420px){.timeline{grid-template-columns:1fr}}
+footer{padding-top:28px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+</style>
+
+<nav><div class="in">
+  <a href="#alcance">Alcance</a><a href="#protocolo">Adquisición</a><a href="#anotacion">Anotación</a><a href="#augmentation">Augmentation</a>
+  <a href="#modelo">Modelo</a><a href="#evaluacion">Evaluación</a><a href="#plan">Plan</a><a href="#recursos">Datasets</a><a href="#riesgos">Riesgos</a>
+</div></nav>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">Propuesta · Visión artificial</div>
+  <h1>Dataset de alimentos con texturas modificadas para adultos mayores</h1>
+  <p class="lead">Un dataset propio de unas 480 fotos originales y cerca de 1.490 con augmentation, para entrenar y evaluar un modelo que reconozca alimentos cuando cambia su textura.</p>
+  <div class="q">¿Hasta qué punto un alimento sigue siendo reconocible cuando cambia su textura?</div>
+</header>
+
+<section id="alcance">
+  <h2>Alcance acotado</h2>
+  <p>Por el tiempo disponible, la propuesta fija 12 alimentos y 4 texturas. Cada combinación se fotografía 10 veces.</p>
+  <div class="stats">
+    <div class="stat"><b>12</b><span>alimentos</span></div>
+    <div class="stat"><b>4</b><span>texturas</span></div>
+    <div class="stat"><b>480</b><span>fotos originales</span></div>
+    <div class="stat"><b>~1.490</b><span>con augmentation (mínimo pedido: 1.000)</span></div>
+  </div>
+
+  <h3>Texturas, alineadas con IDDSI</h3>
+  <p>Las clases siguen la escala internacional de dietas para disfagia, <a href="https://iddsi.org/framework" target="_blank" rel="noopener">IDDSI</a>.</p>
+  <div class="scale">
+    <div class="a"><small>IDDSI 6–7</small><strong>normal</strong><span>Habitual, blando o en bocados</span></div>
+    <div class="b"><small>IDDSI 5</small><strong>picado</strong><span>Minced and moist</span></div>
+    <div class="c"><small>IDDSI 4</small><strong>puré</strong><span>Triturado liso</span></div>
+    <div class="d"><small>IDDSI 3</small><strong>crema</strong><span>Licuado o espeso</span></div>
+  </div>
+
+  <h3>Matriz de captura: fotos originales por combinación</h3>
+  <div class="scroll">
+    <div class="matrix" role="table" aria-label="Fotos por alimento y textura">
+      <div class="h">Alimento</div><div class="h">normal</div><div class="h">picado</div><div class="h">puré</div><div class="h">crema</div>
+      <div class="f">Pescado</div><div class="c a">10</div><div class="c b">10</div><div class="c c3">10</div><div class="c d">10</div>
+      <div class="f">Pollo</div><div class="c a">10</div><div class="c b">10</div><div class="c c3">10</div><div class="c d">10</div>
+      <div class="f">Carne molida</div><div class="c a">10</div><div class="c b">10</div><div class="c c3">10</div><div class="c d">10</div>
+      <div class="f">Huevo</div><div class="c a">10</div><div class="c b">10</div><div class="c c3">10</div><div class="c d">10</div>
+      <div class="f">Lentejas</div><div class="c a">10</div><div class="c b">10</div><div class="c c3">10</div><div class="c d">10</div>
+      <div class="f">Arroz</div><div class="c a">10</div><div class="c b">10</div><div class="c c3">10</div><div class="c d">10</div>
+      <div class="f">Pasta</div><div class="c a">10</div><div class="c b">10</div><div class="c c3">10</div><div class="c d">10</div>
+      <div class="f">Papa</div><div class="c a">10</div><div class="c b">10</div><div class="c c3">10</div><div class="c d">10</div>
+      <div class="f">Zanahoria</div><div class="c a">10</div><div class="c b">10</div><div class="c c3">10</div><div class="c d">10</div>
+      <div class="f">Judías / brócoli</div><div class="c a">10</div><div class="c b">10</div><div class="c c3">10</div><div class="c d">10</div>
+      <div class="f">Fruta</div><div class="c a">10</div><div class="c b">10</div><div class="c c3">10</div><div class="c d">10</div>
+      <div class="f">Pan</div><div class="c a">10</div><div class="c b">10</div><div class="c c3">10</div><div class="c d">10</div>
+    </div>
+  </div>
+  <p class="note">Se pueden cambiar los alimentos según lo que el equipo cocine con facilidad. Si sobra tiempo: 15 fotos por combinación (720 originales). Si falta: 8 alimentos × 4 texturas × 15 fotos (480).</p>
+</section>
+
+<section id="protocolo">
+  <h2>Protocolo de adquisición</h2>
+  <ol class="steps">
+    <li><b>Una tanda, cuatro texturas.</b> Cocinar el alimento una vez y obtener las 4 texturas de esa misma tanda, para que cambie solo la textura.</li>
+    <li><b>Escena controlada.</b> Plato blanco, fondo neutro y cámara a unos 30 cm.</li>
+    <li><b>Variabilidad en cada foto.</b> Dos ángulos (cenital y 45°), 2–3 tipos de luz (natural, cálida, fría) y cambio de plato o porción.</li>
+    <li><b>Formato.</b> JPG con al menos 1024 px en el lado largo.</li>
+    <li><b>Platos mixtos.</b> Al menos 2 fotos por tanda con varios alimentos juntos, como en el ejemplo del enunciado.</li>
+    <li><b>Sin personas ni rostros</b> en ninguna imagen.</li>
+  </ol>
+</section>
+
+<section id="anotacion">
+  <h2>Organización y anotación</h2>
+  <div class="cols">
+    <div class="panel">
+<h3>Estructura de carpetas</h3>
+<pre>dataset/
+├─ images/
+│  ├─ raw/         originales
+│  └─ train_aug/   solo de train
+├─ annotations.csv
+├─ splits/
+│  └─ train.txt  val.txt  test.txt
+└─ README.md       protocolo y licencia</pre>
+    </div>
+    <div class="panel">
+<h3>Campos de annotations.csv</h3>
+<div class="scroll"><table>
+<tr><th>Campo</th><th>Ejemplo</th></tr>
+<tr><td><code>image_id</code></td><td>img_00123.jpg</td></tr>
+<tr><td><code>food_class</code></td><td>salmon</td></tr>
+<tr><td><code>texture_class</code></td><td>puree</td></tr>
+<tr><td><code>iddsi_level</code></td><td>4</td></tr>
+<tr><td><code>is_mixed_plate</code></td><td>0 / 1</td></tr>
+<tr><td><code>lighting</code></td><td>natural / calida / fria</td></tr>
+<tr><td><code>angle</code></td><td>cenital / 45</td></tr>
+<tr><td><code>source_batch</code></td><td>batch_07</td></tr>
+<tr><td><code>recognizability</code></td><td>1–5 (opcional)</td></tr>
+</table></div>
+    </div>
+  </div>
+  <p style="margin-top:14px"><b>Control de calidad:</b> eliminar fotos borrosas y duplicados. Dos personas revisan las etiquetas.</p>
+</section>
+
+<section id="augmentation">
+  <h2>Data augmentation y división de datos</h2>
+  <div class="callout"><b>Orden obligatorio.</b> Primero se divide en train, val y test. Después se aumenta, solo en train. Si se aumenta antes, copias de una misma foto caen en train y en test, y las métricas salen infladas.</div>
+  <div class="cols">
+    <div>
+      <h3 style="margin-top:0">Transformaciones</h3>
+      <ul class="plain">
+        <li>Volteo horizontal y rotación de ±15°.</li>
+        <li>Recorte o zoom entre 0,8 y 1,0.</li>
+        <li>Brillo, contraste y balance de color, para simular la luz.</li>
+        <li>Desenfoque gaussiano leve y ruido.</li>
+        <li>No alterar fuerte el tono ni la saturación: el color ayuda a reconocer el alimento.</li>
+      </ul>
+      <p class="note">Librerías: <code>albumentations</code> o <code>torchvision.transforms</code>.</p>
+    </div>
+    <div>
+      <h3 style="margin-top:0">División</h3>
+      <div class="scroll"><table>
+        <tr><th>Conjunto</th><th class="num">%</th><th class="num">Originales</th><th>Augmentation</th></tr>
+        <tr><td>Train</td><td class="num">70</td><td class="num">~336</td><td>original + 3 copias → ~1.344</td></tr>
+        <tr><td>Val</td><td class="num">15</td><td class="num">~72</td><td>No</td></tr>
+        <tr><td>Test</td><td class="num">15</td><td class="num">~72</td><td>No</td></tr>
+        <tr class="total"><td>Total</td><td class="num">100</td><td class="num">480</td><td>~1.490 imágenes</td></tr>
+      </table></div>
+      <p class="note" style="margin-top:8px">División estratificada por alimento y textura, y por <code>source_batch</code>, no por foto suelta.</p>
+    </div>
+  </div>
+</section>
+
+<section id="modelo">
+  <h2>Modelo: entrada y salida</h2>
+  <p><b>Entrada:</b> una imagen RGB de 224×224 (o 384×384).</p>
+  <p><b>Salida:</b> dos cabezas, una para el alimento y otra para la textura.</p>
+<pre>{
+  "food": "salmon",
+  "food_confidence": 0.82,
+  "texture": "puree",
+  "texture_confidence": 0.91
+}</pre>
+  <p><b>Arquitectura:</b> fine-tuning de ConvNeXt-Tiny o ViT-B/16 preentrenado en ImageNet. Con pocas imágenes conviene congelar el backbone al inicio. Baseline adicional: CLIP zero-shot.</p>
+</section>
+
+<section id="evaluacion">
+  <h2>Evaluación</h2>
+  <p>Estas pruebas responden la pregunta del reto.</p>
+  <ol class="steps">
+    <li><b>Accuracy del alimento por nivel de textura.</b> La caída entre <code>normal</code> y <code>puré</code> es la métrica central.</li>
+    <li><b>Matriz de confusión</b> de alimentos: cuáles se confunden al triturarse.</li>
+    <li><b>Accuracy de la clase de textura.</b></li>
+    <li><b>Generalización:</b> entrenar solo con <code>normal</code> y evaluar en picado, puré y crema.</li>
+    <li><b>Comparación con humanos</b> (opcional): 5–10 personas identifican el alimento en una muestra y se compara con el modelo.</li>
+    <li><b>Grad-CAM</b> para ver si el modelo se fija en color, forma o bordes.</li>
+  </ol>
+</section>
+
+<section id="plan">
+  <h2>Plan de trabajo</h2>
+  <div class="timeline">
+    <div><span class="mono">Fase 1</span>Definir alimentos, cocinar y fotografiar</div>
+    <div><span class="mono">Fase 2</span>Limpieza, etiquetado y división</div>
+    <div><span class="mono">Fase 3</span>Augmentation, entrenamiento y baseline</div>
+    <div><span class="mono">Fase 4</span>Evaluación, análisis e informe</div>
+  </div>
+</section>
+
+<section id="recursos">
+  <h2>Datasets y recursos relacionados</h2>
+  <div class="callout"><b>Sin dataset directo.</b> No encontramos un dataset público de alimentos con texturas modificadas para disfagia o adultos mayores. El dataset propio sería la contribución original. Los siguientes sirven para preentrenar, comparar y citar.</div>
+  <div class="scroll"><table>
+    <tr><th>Dataset</th><th>Uso</th><th>Enlaces</th></tr>
+    <tr><td><b>Food-101</b><br><span class="note">101 clases, 101k imágenes</span></td><td>Preentrenamiento y baseline</td>
+      <td><a href="https://data.vision.ee.ethz.ch/cvl/datasets_extra/food-101/" target="_blank" rel="noopener">ETH</a> · <a href="https://huggingface.co/datasets/ethz/food101" target="_blank" rel="noopener">Hugging Face</a> · <a href="https://www.kaggle.com/datasets/dansbecker/food-101" target="_blank" rel="noopener">Kaggle</a></td></tr>
+    <tr><td><b>FoodSeg103</b><br><span class="note">103 categorías, 7.118 imágenes</span></td><td>Segmentación por ingrediente</td>
+      <td><a href="https://huggingface.co/datasets/AliJkr/FoodSeg103" target="_blank" rel="noopener">Hugging Face</a> · <a href="https://arxiv.org/pdf/2105.05409" target="_blank" rel="noopener">Paper</a> · <a href="https://github.com/dataset-ninja/food-seg-103" target="_blank" rel="noopener">Dataset Ninja</a></td></tr>
+    <tr><td><b>Nutrition5k</b><br><span class="note">5k platos reales con nutrientes</span></td><td>Platos mixtos</td>
+      <td><a href="https://github.com/google-researchdatasets/Nutrition5k" target="_blank" rel="noopener">GitHub</a> · <a href="https://arxiv.org/pdf/2103.03375" target="_blank" rel="noopener">Paper</a></td></tr>
+    <tr><td><b>UEC-Food256 / UECFoodPix</b></td><td>Bounding boxes y segmentación</td>
+      <td><a href="http://foodcam.mobi/dataset256.html" target="_blank" rel="noopener">Página UEC</a></td></tr>
+  </table></div>
+  <h3>Trabajos relacionados con disfagia y texturas</h3>
+  <ul class="plain">
+    <li><a href="https://iddsi.org/framework" target="_blank" rel="noopener">IDDSI Framework</a>: estándar de niveles 3 a 7.</li>
+    <li><a href="https://arxiv.org/pdf/1707.07312" target="_blank" rel="noopener">Red neuronal para medir la concentración de purés comerciales</a>: 390 muestras de 13 purés. Es el trabajo más cercano con imágenes de purés.</li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8628769" target="_blank" rel="noopener">Artículo PMC8628769</a> sobre dietas de textura modificada.</li>
+  </ul>
+  <p class="note">Los enlaces de ETH, Kaggle y UEC no se comprobaron uno por uno. Conviene abrirlos antes de entregar.</p>
+</section>
+
+<section id="riesgos">
+  <h2>Riesgos y mitigaciones</h2>
+  <div class="scroll"><table>
+    <tr><th>Riesgo</th><th>Mitigación</th></tr>
+    <tr><td>Poco tiempo para fotografiar</td><td>Reducir a 8 alimentos y repartir la cocina y las fotos entre el equipo.</td></tr>
+    <tr><td>Fuga de datos por augmentation</td><td>Dividir primero, aumentar después y solo en train.</td></tr>
+    <tr><td>Purés muy parecidos entre sí (blancos o beige)</td><td>Incluir alimentos de color distintivo y registrar la confusión como resultado.</td></tr>
+    <tr><td>El plato o el fondo se correlaciona con la textura</td><td>Usar los mismos platos y fondos en las 4 texturas.</td></tr>
+  </table></div>
+</section>
+
+<footer>Propuesta para el reto «Dataset de alimentos con texturas modificadas para adultos mayores». Basada en el marco IDDSI.</footer>
+</div>

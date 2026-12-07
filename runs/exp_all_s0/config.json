@@ -1,0 +1,14 @@
+{
+  "run_name": "exp_all_s0",
+  "epochs": 40,
+  "batch": 16,
+  "size": 224,
+  "lr": 0.0003,
+  "freeze_epochs": 3,
+  "tex_weight": 0.5,
+  "workers": 6,
+  "seed": 0,
+  "resume": false,
+  "split_seed": 0,
+  "train_textures": null
+}

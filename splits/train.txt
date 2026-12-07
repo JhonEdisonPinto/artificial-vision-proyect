@@ -1,0 +1,100 @@
+Arroz/img1.jpg
+Arroz/img12.jpg
+Arroz/img13.jpg
+Arroz/img14.jpg
+Arroz/img15.jpg
+Arroz/img16.jpg
+Arroz/img17.jpg
+Arroz/img18.jpg
+Arroz/img19.jpg
+Arroz/img2.jpg
+Arroz/img20.jpg
+Arroz/img6.jpg
+Arroz/img7.jpg
+Arroz/img8.jpg
+Frijol/Grano/img1.jpg
+Frijol/Grano/img2.jpg
+Frijol/Grano/img3.jpg
+Frijol/Grano/img4.jpg
+Frijol/Grano/img5.jpg
+Frijol/Grano/img6.jpg
+Frijol/Grano/img7.jpg
+Frijol/Grano/img8.jpg
+Frijol/Licuado/img1.jpg
+Frijol/Licuado/img10.jpg
+Frijol/Licuado/img11.jpg
+Frijol/Licuado/img12.jpg
+Frijol/Licuado/img13.jpg
+Frijol/Licuado/img14.jpg
+Frijol/Licuado/img2.jpg
+Frijol/Licuado/img9.jpg
+Frijol/Sopa/img1.jpg
+Frijol/Sopa/img10.jpg
+Frijol/Sopa/img11.jpg
+Frijol/Sopa/img2.jpg
+Frijol/Sopa/img9.jpg
+Huevo/Entero/img6.jpg
+Huevo/Revuelto/20261020_213026.jpg
+Huevo/Revuelto/20261020_213101.jpg
+Huevo/Revuelto/img3.jpg
+Huevo/Revuelto/img4.jpg
+Huevo/Revuelto/img5.jpg
+Huevo/Revuelto/img6.jpg
+Huevo/Revuelto/img7.jpg
+Huevo/Revuelto/img8.jpg
+Huevo/Tortilla/img10.jpg
+Huevo/Tortilla/img11.jpg
+Huevo/Tortilla/img3.jpg
+Huevo/Tortilla/img4.jpg
+Huevo/Tortilla/img5.jpg
+Huevo/Tortilla/img6.jpg
+Huevo/Tortilla/img7.jpg
+Huevo/Tortilla/img8.jpg
+Huevo/Tortilla/img9.jpg
+Platano/Maduro/img1.jpg
+Platano/Maduro/img2.jpg
+Platano/Maduro/img3.jpg
+Platano/Maduro/img4.jpg
+Platano/Maduro/img5.jpg
+Platano/Maduro/img6.jpg
+Platano/Maduro/img7.jpg
+Platano/Maduro/img8.jpg
+Platano/Maduro/Rodajas/img10.jpg
+Platano/Maduro/Rodajas/img11.jpg
+Platano/Maduro/Rodajas/img12.jpg
+Platano/Maduro/Rodajas/img13.jpg
+Platano/Maduro/Rodajas/img14.jpg
+Platano/Maduro/Rodajas/img6.jpg
+Platano/Maduro/Rodajas/img7.jpg
+Platano/Maduro/Rodajas/img8.jpg
+Platano/Maduro/Rodajas/img9.jpg
+Platano/Maduro/Tajadas/img1.jpg
+Platano/Maduro/Tajadas/img2.jpg
+Platano/Maduro/Tajadas/img3.jpg
+Platano/Maduro/Tajadas/img4.jpg
+Platano/Maduro/Tajadas/img5.jpg
+Platano/Maduro/Tajadas/img6.jpg
+Platano/Maduro/Tajadas/img7.jpg
+Platano/Maduro/Tajadas/img8.jpg
+Pollo/Desmechado/img1.jpg
+Pollo/Desmechado/img10.jpg
+Pollo/Desmechado/img11.jpg
+Pollo/Desmechado/img2.jpg
+Pollo/Desmechado/img3.jpg
+Pollo/Desmechado/img4.jpg
+Pollo/Desmechado/img5.jpg
+Pollo/Desmechado/img9.jpg
+Pollo/Filete de pollo/img3.jpg
+Pollo/Filete de pollo/img4.jpg
+Pollo/Filete de pollo/img5.jpg
+Zanahoria/En rodajas/img1.jpg
+Zanahoria/En rodajas/img10.jpg
+Zanahoria/En rodajas/img11.jpg
+Zanahoria/En rodajas/img15.jpg
+Zanahoria/En rodajas/img16.jpg
+Zanahoria/En rodajas/img17.jpg
+Zanahoria/En rodajas/img2.jpg
+Zanahoria/En rodajas/img3.jpg
+Zanahoria/En rodajas/img4.jpg
+Zanahoria/En rodajas/img5.jpg
+Zanahoria/En rodajas/img9.jpg

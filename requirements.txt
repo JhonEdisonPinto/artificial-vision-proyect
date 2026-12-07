@@ -1,0 +1,11 @@
+# PyTorch y torchvision se instalan aparte según el hardware (ver README.md)
+torch>=2.9
+torchvision>=0.24
+numpy
+pandas
+pillow
+scikit-learn
+matplotlib
+requests
+jupyter
+ipykernel

@@ -1,0 +1,98 @@
+{
+  "metrics": {
+    "food_acc": 1.0,
+    "food_f1": 1.0,
+    "tex_acc": 0.05263157894736842,
+    "tex_f1": 0.025
+  },
+  "food": {
+    "arroz": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "frijol": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "huevo": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "platano": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "pollo": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "zanahoria": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 19.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 19.0
+    }
+  },
+  "texture": {
+    "normal": {
+      "precision": 1.0,
+      "recall": 0.05263157894736842,
+      "f1-score": 0.1,
+      "support": 19.0
+    },
+    "picado": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "pure": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "triturado": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "accuracy": 0.05263157894736842,
+    "macro avg": {
+      "precision": 0.25,
+      "recall": 0.013157894736842105,
+      "f1-score": 0.025,
+      "support": 19.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 0.05263157894736842,
+      "f1-score": 0.1,
+      "support": 19.0
+    }
+  }
+}

@@ -1,0 +1,260 @@
+image_id,component,food_class,presentation,texture_class,foods_present,group,split,review_note
+Arroz/img1.jpg,individual,arroz,,normal,,Arroz#0,train,
+Arroz/img10.jpg,individual,arroz,,normal,,Arroz#3,val,
+Arroz/img11.jpg,individual,arroz,,normal,,Arroz#3,val,
+Arroz/img12.jpg,individual,arroz,,normal,,Arroz#4,train,
+Arroz/img13.jpg,individual,arroz,,normal,,Arroz#4,train,
+Arroz/img14.jpg,individual,arroz,,normal,,Arroz#4,train,
+Arroz/img15.jpg,individual,arroz,,normal,,Arroz#5,train,
+Arroz/img16.jpg,individual,arroz,,normal,,Arroz#5,train,
+Arroz/img17.jpg,individual,arroz,,normal,,Arroz#5,train,
+Arroz/img18.jpg,individual,arroz,,normal,,Arroz#6,train,
+Arroz/img19.jpg,individual,arroz,,normal,,Arroz#6,train,
+Arroz/img2.jpg,individual,arroz,,normal,,Arroz#0,train,
+Arroz/img20.jpg,individual,arroz,,normal,,Arroz#6,train,
+Arroz/img3.jpg,individual,arroz,,normal,,Arroz#1,test,
+Arroz/img4.jpg,individual,arroz,,normal,,Arroz#1,test,
+Arroz/img5.jpg,individual,arroz,,normal,,Arroz#1,test,
+Arroz/img6.jpg,individual,arroz,,normal,,Arroz#2,train,
+Arroz/img7.jpg,individual,arroz,,normal,,Arroz#2,train,
+Arroz/img8.jpg,individual,arroz,,normal,,Arroz#2,train,
+Arroz/img9.jpg,individual,arroz,,normal,,Arroz#3,val,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo/img1.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Completo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo#0,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo/img10.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Completo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo#3,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo/img2.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Completo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo#0,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo/img3.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Completo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo#1,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo/img4.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Completo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo#1,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo/img5.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Completo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo#1,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo/img6.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Completo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo#2,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo/img7.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Completo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo#2,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo/img8.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Completo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo#2,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo/img9.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Completo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Completo#3,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo/img1.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Pollo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo#0,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo/img10.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Pollo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo#3,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo/img2.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Pollo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo#0,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo/img3.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Pollo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo#1,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo/img4.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Pollo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo#1,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo/img5.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Pollo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo#1,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo/img6.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Pollo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo#2,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo/img7.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Pollo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo#2,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo/img8.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Pollo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo#2,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo/img9.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Pollo,,arroz;pollo;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Pollo#3,,
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria/img1.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria,,zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria#0,,verificado en foto: sopa con zanahoria visible; se etiqueta solo zanahoria (los demas ingredientes no son clases del modelo)
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria/img2.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria,,zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria#0,,verificado en foto: sopa con zanahoria visible; se etiqueta solo zanahoria (los demas ingredientes no son clases del modelo)
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria/img3.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria,,zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria#1,,verificado en foto: sopa con zanahoria visible; se etiqueta solo zanahoria (los demas ingredientes no son clases del modelo)
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria/img4.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria,,zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria#1,,verificado en foto: sopa con zanahoria visible; se etiqueta solo zanahoria (los demas ingredientes no son clases del modelo)
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria/img5.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria,,zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria#1,,verificado en foto: sopa con zanahoria visible; se etiqueta solo zanahoria (los demas ingredientes no son clases del modelo)
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria/img6.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria,,zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria#2,,verificado en foto: sopa con zanahoria visible; se etiqueta solo zanahoria (los demas ingredientes no son clases del modelo)
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria/img7.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria,,zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria#2,,verificado en foto: sopa con zanahoria visible; se etiqueta solo zanahoria (los demas ingredientes no son clases del modelo)
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria/img8.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria,,zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria#2,,verificado en foto: sopa con zanahoria visible; se etiqueta solo zanahoria (los demas ingredientes no son clases del modelo)
+Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria/img9.jpg,plato,,Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria,,zanahoria,Compuestos/Almuerzo U Central/Almuerzo Pollo/Sopa Zanahoria#3,,verificado en foto: sopa con zanahoria visible; se etiqueta solo zanahoria (los demas ingredientes no son clases del modelo)
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz/img1.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Arroz,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz#0,,"verificado en foto: arroz con ensalada de papa, zanahoria y remolacha"
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz/img10.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Arroz,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz#3,,"verificado en foto: arroz con ensalada de papa, zanahoria y remolacha"
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz/img2.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Arroz,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz#0,,"verificado en foto: arroz con ensalada de papa, zanahoria y remolacha"
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz/img3.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Arroz,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz#1,,"verificado en foto: arroz con ensalada de papa, zanahoria y remolacha"
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz/img4.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Arroz,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz#1,,"verificado en foto: arroz con ensalada de papa, zanahoria y remolacha"
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz/img5.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Arroz,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz#1,,"verificado en foto: arroz con ensalada de papa, zanahoria y remolacha"
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz/img6.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Arroz,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz#2,,"verificado en foto: arroz con ensalada de papa, zanahoria y remolacha"
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz/img7.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Arroz,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz#2,,"verificado en foto: arroz con ensalada de papa, zanahoria y remolacha"
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz/img8.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Arroz,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz#2,,"verificado en foto: arroz con ensalada de papa, zanahoria y remolacha"
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz/img9.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Arroz,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Arroz#3,,"verificado en foto: arroz con ensalada de papa, zanahoria y remolacha"
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo/img1.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Completo,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo#0,,verificado en foto: arroz y ensalada; la sopa de platano a un lado y el banano crudo no hacen parte del plato y no se etiquetan
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo/img10.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Completo,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo#3,,verificado en foto: arroz y ensalada; la sopa de platano a un lado y el banano crudo no hacen parte del plato y no se etiquetan
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo/img2.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Completo,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo#0,,verificado en foto: arroz y ensalada; la sopa de platano a un lado y el banano crudo no hacen parte del plato y no se etiquetan
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo/img3.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Completo,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo#1,,verificado en foto: arroz y ensalada; la sopa de platano a un lado y el banano crudo no hacen parte del plato y no se etiquetan
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo/img4.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Completo,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo#1,,verificado en foto: arroz y ensalada; la sopa de platano a un lado y el banano crudo no hacen parte del plato y no se etiquetan
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo/img5.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Completo,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo#1,,verificado en foto: arroz y ensalada; la sopa de platano a un lado y el banano crudo no hacen parte del plato y no se etiquetan
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo/img6.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Completo,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo#2,,verificado en foto: arroz y ensalada; la sopa de platano a un lado y el banano crudo no hacen parte del plato y no se etiquetan
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo/img7.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Completo,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo#2,,verificado en foto: arroz y ensalada; la sopa de platano a un lado y el banano crudo no hacen parte del plato y no se etiquetan
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo/img8.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Completo,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo#2,,verificado en foto: arroz y ensalada; la sopa de platano a un lado y el banano crudo no hacen parte del plato y no se etiquetan
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo/img9.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Completo,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Completo#3,,verificado en foto: arroz y ensalada; la sopa de platano a un lado y el banano crudo no hacen parte del plato y no se etiquetan
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha/img1.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha#0,,verificado en foto: ensalada con papa y zanahoria; arroz parcialmente visible
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha/img10.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha#3,,verificado en foto: ensalada con papa y zanahoria; arroz parcialmente visible
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha/img2.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha#0,,verificado en foto: ensalada con papa y zanahoria; arroz parcialmente visible
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha/img3.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha#1,,verificado en foto: ensalada con papa y zanahoria; arroz parcialmente visible
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha/img4.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha#1,,verificado en foto: ensalada con papa y zanahoria; arroz parcialmente visible
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha/img5.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha#1,,verificado en foto: ensalada con papa y zanahoria; arroz parcialmente visible
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha/img6.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha#2,,verificado en foto: ensalada con papa y zanahoria; arroz parcialmente visible
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha/img7.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha#2,,verificado en foto: ensalada con papa y zanahoria; arroz parcialmente visible
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha/img8.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha#2,,verificado en foto: ensalada con papa y zanahoria; arroz parcialmente visible
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha/img9.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha,,arroz;papa;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Ensalada-Papa-Zanahoria-Remolacha#3,,verificado en foto: ensalada con papa y zanahoria; arroz parcialmente visible
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano/img1.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Sopa Plátano,,platano;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano#0,,verificado en foto: sopa con zanahoria visible; platano segun el nombre de la preparacion
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano/img10.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Sopa Plátano,,platano;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano#3,,verificado en foto: sopa con zanahoria visible; platano segun el nombre de la preparacion
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano/img2.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Sopa Plátano,,platano;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano#0,,verificado en foto: sopa con zanahoria visible; platano segun el nombre de la preparacion
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano/img3.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Sopa Plátano,,platano;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano#1,,verificado en foto: sopa con zanahoria visible; platano segun el nombre de la preparacion
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano/img4.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Sopa Plátano,,platano;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano#1,,verificado en foto: sopa con zanahoria visible; platano segun el nombre de la preparacion
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano/img5.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Sopa Plátano,,platano;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano#1,,verificado en foto: sopa con zanahoria visible; platano segun el nombre de la preparacion
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano/img6.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Sopa Plátano,,platano;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano#2,,verificado en foto: sopa con zanahoria visible; platano segun el nombre de la preparacion
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano/img7.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Sopa Plátano,,platano;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano#2,,verificado en foto: sopa con zanahoria visible; platano segun el nombre de la preparacion
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano/img8.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Sopa Plátano,,platano;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano#2,,verificado en foto: sopa con zanahoria visible; platano segun el nombre de la preparacion
+Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano/img9.jpg,plato,,Almuerzo U Central/Almuerzo Robalo/Sopa Plátano,,platano;zanahoria,Compuestos/Almuerzo U Central/Almuerzo Robalo/Sopa Plátano#3,,verificado en foto: sopa con zanahoria visible; platano segun el nombre de la preparacion
+Compuestos/Frijol + Huevo/img1.jpg,plato,,Frijol + Huevo,,frijol;huevo,Compuestos/Frijol + Huevo#0,,
+Compuestos/Frijol + Huevo/img10.jpg,plato,,Frijol + Huevo,,frijol;huevo,Compuestos/Frijol + Huevo#3,,
+Compuestos/Frijol + Huevo/img11.jpg,plato,,Frijol + Huevo,,frijol;huevo,Compuestos/Frijol + Huevo#3,,
+Compuestos/Frijol + Huevo/img12.jpg,plato,,Frijol + Huevo,,frijol;huevo,Compuestos/Frijol + Huevo#4,,
+Compuestos/Frijol + Huevo/img2.jpg,plato,,Frijol + Huevo,,frijol;huevo,Compuestos/Frijol + Huevo#0,,
+Compuestos/Frijol + Huevo/img3.jpg,plato,,Frijol + Huevo,,frijol;huevo,Compuestos/Frijol + Huevo#1,,
+Compuestos/Frijol + Huevo/img4.jpg,plato,,Frijol + Huevo,,frijol;huevo,Compuestos/Frijol + Huevo#1,,
+Compuestos/Frijol + Huevo/img5.jpg,plato,,Frijol + Huevo,,frijol;huevo,Compuestos/Frijol + Huevo#1,,
+Compuestos/Frijol + Huevo/img6.jpg,plato,,Frijol + Huevo,,frijol;huevo,Compuestos/Frijol + Huevo#2,,
+Compuestos/Frijol + Huevo/img7.jpg,plato,,Frijol + Huevo,,frijol;huevo,Compuestos/Frijol + Huevo#2,,
+Compuestos/Frijol + Huevo/img8.jpg,plato,,Frijol + Huevo,,frijol;huevo,Compuestos/Frijol + Huevo#2,,
+Compuestos/Frijol + Huevo/img9.jpg,plato,,Frijol + Huevo,,frijol;huevo,Compuestos/Frijol + Huevo#3,,
+Compuestos/Pollo + Huevo/img1.jpg,plato,,Pollo + Huevo,,huevo;pollo,Compuestos/Pollo + Huevo#0,,
+Compuestos/Pollo + Huevo/img10.jpg,plato,,Pollo + Huevo,,huevo;pollo,Compuestos/Pollo + Huevo#3,,
+Compuestos/Pollo + Huevo/img11.jpg,plato,,Pollo + Huevo,,huevo;pollo,Compuestos/Pollo + Huevo#3,,
+Compuestos/Pollo + Huevo/img12.jpg,plato,,Pollo + Huevo,,huevo;pollo,Compuestos/Pollo + Huevo#4,,
+Compuestos/Pollo + Huevo/img2.jpg,plato,,Pollo + Huevo,,huevo;pollo,Compuestos/Pollo + Huevo#0,,
+Compuestos/Pollo + Huevo/img3.jpg,plato,,Pollo + Huevo,,huevo;pollo,Compuestos/Pollo + Huevo#1,,
+Compuestos/Pollo + Huevo/img4.jpg,plato,,Pollo + Huevo,,huevo;pollo,Compuestos/Pollo + Huevo#1,,
+Compuestos/Pollo + Huevo/img5.jpg,plato,,Pollo + Huevo,,huevo;pollo,Compuestos/Pollo + Huevo#1,,
+Compuestos/Pollo + Huevo/img6.jpg,plato,,Pollo + Huevo,,huevo;pollo,Compuestos/Pollo + Huevo#2,,
+Compuestos/Pollo + Huevo/img7.jpg,plato,,Pollo + Huevo,,huevo;pollo,Compuestos/Pollo + Huevo#2,,
+Compuestos/Pollo + Huevo/img8.jpg,plato,,Pollo + Huevo,,huevo;pollo,Compuestos/Pollo + Huevo#2,,
+Compuestos/Pollo + Huevo/img9.jpg,plato,,Pollo + Huevo,,huevo;pollo,Compuestos/Pollo + Huevo#3,,
+Compuestos/Pollo + Papas/img1.jpg,plato,,Pollo + Papas,,papa;pollo,Compuestos/Pollo + Papas#0,,"verificado en foto: rodajas de papa asada (interior crema, piel fina, sin caramelizar); no es platano maduro"
+Compuestos/Pollo + Papas/img10.jpg,plato,,Pollo + Papas,,papa;pollo,Compuestos/Pollo + Papas#3,,"verificado en foto: rodajas de papa asada (interior crema, piel fina, sin caramelizar); no es platano maduro"
+Compuestos/Pollo + Papas/img11.jpg,plato,,Pollo + Papas,,papa;pollo,Compuestos/Pollo + Papas#3,,"verificado en foto: rodajas de papa asada (interior crema, piel fina, sin caramelizar); no es platano maduro"
+Compuestos/Pollo + Papas/img12.jpg,plato,,Pollo + Papas,,papa;pollo,Compuestos/Pollo + Papas#4,,"verificado en foto: rodajas de papa asada (interior crema, piel fina, sin caramelizar); no es platano maduro"
+Compuestos/Pollo + Papas/img2.jpg,plato,,Pollo + Papas,,papa;pollo,Compuestos/Pollo + Papas#0,,"verificado en foto: rodajas de papa asada (interior crema, piel fina, sin caramelizar); no es platano maduro"
+Compuestos/Pollo + Papas/img3.jpg,plato,,Pollo + Papas,,papa;pollo,Compuestos/Pollo + Papas#1,,"verificado en foto: rodajas de papa asada (interior crema, piel fina, sin caramelizar); no es platano maduro"
+Compuestos/Pollo + Papas/img4.jpg,plato,,Pollo + Papas,,papa;pollo,Compuestos/Pollo + Papas#1,,"verificado en foto: rodajas de papa asada (interior crema, piel fina, sin caramelizar); no es platano maduro"
+Compuestos/Pollo + Papas/img5.jpg,plato,,Pollo + Papas,,papa;pollo,Compuestos/Pollo + Papas#1,,"verificado en foto: rodajas de papa asada (interior crema, piel fina, sin caramelizar); no es platano maduro"
+Compuestos/Pollo + Papas/img6.jpg,plato,,Pollo + Papas,,papa;pollo,Compuestos/Pollo + Papas#2,,"verificado en foto: rodajas de papa asada (interior crema, piel fina, sin caramelizar); no es platano maduro"
+Compuestos/Pollo + Papas/img7.jpg,plato,,Pollo + Papas,,papa;pollo,Compuestos/Pollo + Papas#2,,"verificado en foto: rodajas de papa asada (interior crema, piel fina, sin caramelizar); no es platano maduro"
+Compuestos/Pollo + Papas/img8.jpg,plato,,Pollo + Papas,,papa;pollo,Compuestos/Pollo + Papas#2,,"verificado en foto: rodajas de papa asada (interior crema, piel fina, sin caramelizar); no es platano maduro"
+Compuestos/Pollo + Papas/img9.jpg,plato,,Pollo + Papas,,papa;pollo,Compuestos/Pollo + Papas#3,,"verificado en foto: rodajas de papa asada (interior crema, piel fina, sin caramelizar); no es platano maduro"
+Frijol/Grano/img1.jpg,individual,frijol,Grano,normal,,Frijol/Grano#0,train,
+Frijol/Grano/img10.jpg,individual,frijol,Grano,normal,,Frijol/Grano#3,val,
+Frijol/Grano/img11.jpg,individual,frijol,Grano,normal,,Frijol/Grano#3,val,
+Frijol/Grano/img12.jpg,individual,frijol,Grano,normal,,Frijol/Grano#4,test,
+Frijol/Grano/img13.jpg,individual,frijol,Grano,normal,,Frijol/Grano#4,test,
+Frijol/Grano/img14.jpg,individual,frijol,Grano,normal,,Frijol/Grano#4,test,
+Frijol/Grano/img2.jpg,individual,frijol,Grano,normal,,Frijol/Grano#0,train,
+Frijol/Grano/img3.jpg,individual,frijol,Grano,normal,,Frijol/Grano#1,train,
+Frijol/Grano/img4.jpg,individual,frijol,Grano,normal,,Frijol/Grano#1,train,
+Frijol/Grano/img5.jpg,individual,frijol,Grano,normal,,Frijol/Grano#1,train,
+Frijol/Grano/img6.jpg,individual,frijol,Grano,normal,,Frijol/Grano#2,train,
+Frijol/Grano/img7.jpg,individual,frijol,Grano,normal,,Frijol/Grano#2,train,
+Frijol/Grano/img8.jpg,individual,frijol,Grano,normal,,Frijol/Grano#2,train,
+Frijol/Grano/img9.jpg,individual,frijol,Grano,normal,,Frijol/Grano#3,val,
+Frijol/Licuado/img1.jpg,individual,frijol,Licuado,pure,,Frijol/Licuado#0,train,
+Frijol/Licuado/img10.jpg,individual,frijol,Licuado,pure,,Frijol/Licuado#3,train,
+Frijol/Licuado/img11.jpg,individual,frijol,Licuado,pure,,Frijol/Licuado#3,train,
+Frijol/Licuado/img12.jpg,individual,frijol,Licuado,pure,,Frijol/Licuado#4,train,
+Frijol/Licuado/img13.jpg,individual,frijol,Licuado,pure,,Frijol/Licuado#4,train,
+Frijol/Licuado/img14.jpg,individual,frijol,Licuado,pure,,Frijol/Licuado#4,train,
+Frijol/Licuado/img2.jpg,individual,frijol,Licuado,pure,,Frijol/Licuado#0,train,
+Frijol/Licuado/img3.jpg,individual,frijol,Licuado,pure,,Frijol/Licuado#1,test,
+Frijol/Licuado/img4.jpg,individual,frijol,Licuado,pure,,Frijol/Licuado#1,test,
+Frijol/Licuado/img5.jpg,individual,frijol,Licuado,pure,,Frijol/Licuado#1,test,
+Frijol/Licuado/img6.jpg,individual,frijol,Licuado,pure,,Frijol/Licuado#2,val,
+Frijol/Licuado/img7.jpg,individual,frijol,Licuado,pure,,Frijol/Licuado#2,val,
+Frijol/Licuado/img8.jpg,individual,frijol,Licuado,pure,,Frijol/Licuado#2,val,
+Frijol/Licuado/img9.jpg,individual,frijol,Licuado,pure,,Frijol/Licuado#3,train,
+Frijol/Sopa/img1.jpg,individual,frijol,Sopa,triturado,,Frijol/Sopa#0,train,
+Frijol/Sopa/img10.jpg,individual,frijol,Sopa,triturado,,Frijol/Sopa#3,train,
+Frijol/Sopa/img11.jpg,individual,frijol,Sopa,triturado,,Frijol/Sopa#3,train,
+Frijol/Sopa/img2.jpg,individual,frijol,Sopa,triturado,,Frijol/Sopa#0,train,
+Frijol/Sopa/img3.jpg,individual,frijol,Sopa,triturado,,Frijol/Sopa#1,test,
+Frijol/Sopa/img4.jpg,individual,frijol,Sopa,triturado,,Frijol/Sopa#1,test,
+Frijol/Sopa/img5.jpg,individual,frijol,Sopa,triturado,,Frijol/Sopa#1,test,
+Frijol/Sopa/img6.jpg,individual,frijol,Sopa,triturado,,Frijol/Sopa#2,val,
+Frijol/Sopa/img7.jpg,individual,frijol,Sopa,triturado,,Frijol/Sopa#2,val,
+Frijol/Sopa/img8.jpg,individual,frijol,Sopa,triturado,,Frijol/Sopa#2,val,
+Frijol/Sopa/img9.jpg,individual,frijol,Sopa,triturado,,Frijol/Sopa#3,train,
+Huevo/Entero/img2.jpg,individual,huevo,Entero,normal,,Huevo/Entero#0,val,
+Huevo/Entero/img3.jpg,individual,huevo,Entero,normal,,Huevo/Entero#1,test,
+Huevo/Entero/img4.jpg,individual,huevo,Entero,normal,,Huevo/Entero#1,test,
+Huevo/Entero/img5.jpg,individual,huevo,Entero,normal,,Huevo/Entero#1,test,
+Huevo/Entero/img6.jpg,individual,huevo,Entero,normal,,Huevo/Entero#2,train,
+Huevo/Revuelto/20261020_213026.jpg,individual,huevo,Revuelto,normal,,Huevo/Revuelto#6753673,train,
+Huevo/Revuelto/20261020_213101.jpg,individual,huevo,Revuelto,normal,,Huevo/Revuelto#6753673,train,
+Huevo/Revuelto/img1.jpg,individual,huevo,Revuelto,normal,,Huevo/Revuelto#0,test,
+Huevo/Revuelto/img10.jpg,individual,huevo,Revuelto,normal,,Huevo/Revuelto#3,val,
+Huevo/Revuelto/img2.jpg,individual,huevo,Revuelto,normal,,Huevo/Revuelto#0,test,
+Huevo/Revuelto/img3.jpg,individual,huevo,Revuelto,normal,,Huevo/Revuelto#1,train,
+Huevo/Revuelto/img4.jpg,individual,huevo,Revuelto,normal,,Huevo/Revuelto#1,train,
+Huevo/Revuelto/img5.jpg,individual,huevo,Revuelto,normal,,Huevo/Revuelto#1,train,
+Huevo/Revuelto/img6.jpg,individual,huevo,Revuelto,normal,,Huevo/Revuelto#2,train,
+Huevo/Revuelto/img7.jpg,individual,huevo,Revuelto,normal,,Huevo/Revuelto#2,train,
+Huevo/Revuelto/img8.jpg,individual,huevo,Revuelto,normal,,Huevo/Revuelto#2,train,
+Huevo/Revuelto/img9.jpg,individual,huevo,Revuelto,normal,,Huevo/Revuelto#3,val,
+Huevo/Tortilla/img1.jpg,individual,huevo,Tortilla,normal,,Huevo/Tortilla#0,test,
+Huevo/Tortilla/img10.jpg,individual,huevo,Tortilla,normal,,Huevo/Tortilla#3,train,
+Huevo/Tortilla/img11.jpg,individual,huevo,Tortilla,normal,,Huevo/Tortilla#3,train,
+Huevo/Tortilla/img12.jpg,individual,huevo,Tortilla,normal,,Huevo/Tortilla#4,val,
+Huevo/Tortilla/img13.jpg,individual,huevo,Tortilla,normal,,Huevo/Tortilla#4,val,
+Huevo/Tortilla/img2.jpg,individual,huevo,Tortilla,normal,,Huevo/Tortilla#0,test,
+Huevo/Tortilla/img3.jpg,individual,huevo,Tortilla,normal,,Huevo/Tortilla#1,train,
+Huevo/Tortilla/img4.jpg,individual,huevo,Tortilla,normal,,Huevo/Tortilla#1,train,
+Huevo/Tortilla/img5.jpg,individual,huevo,Tortilla,normal,,Huevo/Tortilla#1,train,
+Huevo/Tortilla/img6.jpg,individual,huevo,Tortilla,normal,,Huevo/Tortilla#2,train,
+Huevo/Tortilla/img7.jpg,individual,huevo,Tortilla,normal,,Huevo/Tortilla#2,train,
+Huevo/Tortilla/img8.jpg,individual,huevo,Tortilla,normal,,Huevo/Tortilla#2,train,
+Huevo/Tortilla/img9.jpg,individual,huevo,Tortilla,normal,,Huevo/Tortilla#3,train,
+Platano/Maduro/img1.jpg,individual,platano,Maduro,normal,,Platano/Maduro#0,train,
+Platano/Maduro/img2.jpg,individual,platano,Maduro,normal,,Platano/Maduro#0,train,
+Platano/Maduro/img3.jpg,individual,platano,Maduro,normal,,Platano/Maduro#1,train,
+Platano/Maduro/img4.jpg,individual,platano,Maduro,normal,,Platano/Maduro#1,train,
+Platano/Maduro/img5.jpg,individual,platano,Maduro,normal,,Platano/Maduro#1,train,
+Platano/Maduro/img6.jpg,individual,platano,Maduro,normal,,Platano/Maduro#2,train,
+Platano/Maduro/img7.jpg,individual,platano,Maduro,normal,,Platano/Maduro#2,train,
+Platano/Maduro/img8.jpg,individual,platano,Maduro,normal,,Platano/Maduro#2,train,
+Platano/Maduro/Rodajas/img1.jpg,individual,platano,Maduro/Rodajas,normal,,Platano/Maduro/Rodajas#0,val,
+Platano/Maduro/Rodajas/img10.jpg,individual,platano,Maduro/Rodajas,normal,,Platano/Maduro/Rodajas#3,train,
+Platano/Maduro/Rodajas/img11.jpg,individual,platano,Maduro/Rodajas,normal,,Platano/Maduro/Rodajas#3,train,
+Platano/Maduro/Rodajas/img12.jpg,individual,platano,Maduro/Rodajas,normal,,Platano/Maduro/Rodajas#4,train,
+Platano/Maduro/Rodajas/img13.jpg,individual,platano,Maduro/Rodajas,normal,,Platano/Maduro/Rodajas#4,train,
+Platano/Maduro/Rodajas/img14.jpg,individual,platano,Maduro/Rodajas,normal,,Platano/Maduro/Rodajas#4,train,
+Platano/Maduro/Rodajas/img2.jpg,individual,platano,Maduro/Rodajas,normal,,Platano/Maduro/Rodajas#0,val,
+Platano/Maduro/Rodajas/img3.jpg,individual,platano,Maduro/Rodajas,normal,,Platano/Maduro/Rodajas#1,test,
+Platano/Maduro/Rodajas/img4.jpg,individual,platano,Maduro/Rodajas,normal,,Platano/Maduro/Rodajas#1,test,
+Platano/Maduro/Rodajas/img5.jpg,individual,platano,Maduro/Rodajas,normal,,Platano/Maduro/Rodajas#1,test,
+Platano/Maduro/Rodajas/img6.jpg,individual,platano,Maduro/Rodajas,normal,,Platano/Maduro/Rodajas#2,train,
+Platano/Maduro/Rodajas/img7.jpg,individual,platano,Maduro/Rodajas,normal,,Platano/Maduro/Rodajas#2,train,
+Platano/Maduro/Rodajas/img8.jpg,individual,platano,Maduro/Rodajas,normal,,Platano/Maduro/Rodajas#2,train,
+Platano/Maduro/Rodajas/img9.jpg,individual,platano,Maduro/Rodajas,normal,,Platano/Maduro/Rodajas#3,train,
+Platano/Maduro/Tajadas/img1.jpg,individual,platano,Maduro/Tajadas,normal,,Platano/Maduro/Tajadas#0,train,
+Platano/Maduro/Tajadas/img2.jpg,individual,platano,Maduro/Tajadas,normal,,Platano/Maduro/Tajadas#0,train,
+Platano/Maduro/Tajadas/img3.jpg,individual,platano,Maduro/Tajadas,normal,,Platano/Maduro/Tajadas#1,train,
+Platano/Maduro/Tajadas/img4.jpg,individual,platano,Maduro/Tajadas,normal,,Platano/Maduro/Tajadas#1,train,
+Platano/Maduro/Tajadas/img5.jpg,individual,platano,Maduro/Tajadas,normal,,Platano/Maduro/Tajadas#1,train,
+Platano/Maduro/Tajadas/img6.jpg,individual,platano,Maduro/Tajadas,normal,,Platano/Maduro/Tajadas#2,train,
+Platano/Maduro/Tajadas/img7.jpg,individual,platano,Maduro/Tajadas,normal,,Platano/Maduro/Tajadas#2,train,
+Platano/Maduro/Tajadas/img8.jpg,individual,platano,Maduro/Tajadas,normal,,Platano/Maduro/Tajadas#2,train,
+Pollo/Desmechado/img1.jpg,individual,pollo,Desmechado,picado,,Pollo/Desmechado#0,train,
+Pollo/Desmechado/img10.jpg,individual,pollo,Desmechado,picado,,Pollo/Desmechado#3,train,
+Pollo/Desmechado/img11.jpg,individual,pollo,Desmechado,picado,,Pollo/Desmechado#3,train,
+Pollo/Desmechado/img12.jpg,individual,pollo,Desmechado,picado,,Pollo/Desmechado#4,test,
+Pollo/Desmechado/img13.jpg,individual,pollo,Desmechado,picado,,Pollo/Desmechado#4,test,
+Pollo/Desmechado/img2.jpg,individual,pollo,Desmechado,picado,,Pollo/Desmechado#0,train,
+Pollo/Desmechado/img3.jpg,individual,pollo,Desmechado,picado,,Pollo/Desmechado#1,train,
+Pollo/Desmechado/img4.jpg,individual,pollo,Desmechado,picado,,Pollo/Desmechado#1,train,
+Pollo/Desmechado/img5.jpg,individual,pollo,Desmechado,picado,,Pollo/Desmechado#1,train,
+Pollo/Desmechado/img6.jpg,individual,pollo,Desmechado,picado,,Pollo/Desmechado#2,val,
+Pollo/Desmechado/img7.jpg,individual,pollo,Desmechado,picado,,Pollo/Desmechado#2,val,
+Pollo/Desmechado/img8.jpg,individual,pollo,Desmechado,picado,,Pollo/Desmechado#2,val,
+Pollo/Desmechado/img9.jpg,individual,pollo,Desmechado,picado,,Pollo/Desmechado#3,train,
+Pollo/Filete de pollo/img1.jpg,individual,pollo,Filete de pollo,normal,,Pollo/Filete de pollo#0,test,
+Pollo/Filete de pollo/img2.jpg,individual,pollo,Filete de pollo,normal,,Pollo/Filete de pollo#0,test,
+Pollo/Filete de pollo/img3.jpg,individual,pollo,Filete de pollo,normal,,Pollo/Filete de pollo#1,train,
+Pollo/Filete de pollo/img4.jpg,individual,pollo,Filete de pollo,normal,,Pollo/Filete de pollo#1,train,
+Pollo/Filete de pollo/img5.jpg,individual,pollo,Filete de pollo,normal,,Pollo/Filete de pollo#1,train,
+Zanahoria/En rodajas/img1.jpg,individual,zanahoria,En rodajas,normal,,Zanahoria/En rodajas#0,train,
+Zanahoria/En rodajas/img10.jpg,individual,zanahoria,En rodajas,normal,,Zanahoria/En rodajas#3,train,
+Zanahoria/En rodajas/img11.jpg,individual,zanahoria,En rodajas,normal,,Zanahoria/En rodajas#3,train,
+Zanahoria/En rodajas/img12.jpg,individual,zanahoria,En rodajas,normal,,Zanahoria/En rodajas#4,val,
+Zanahoria/En rodajas/img13.jpg,individual,zanahoria,En rodajas,normal,,Zanahoria/En rodajas#4,val,
+Zanahoria/En rodajas/img14.jpg,individual,zanahoria,En rodajas,normal,,Zanahoria/En rodajas#4,val,
+Zanahoria/En rodajas/img15.jpg,individual,zanahoria,En rodajas,normal,,Zanahoria/En rodajas#5,train,
+Zanahoria/En rodajas/img16.jpg,individual,zanahoria,En rodajas,normal,,Zanahoria/En rodajas#5,train,
+Zanahoria/En rodajas/img17.jpg,individual,zanahoria,En rodajas,normal,,Zanahoria/En rodajas#5,train,
+Zanahoria/En rodajas/img2.jpg,individual,zanahoria,En rodajas,normal,,Zanahoria/En rodajas#0,train,
+Zanahoria/En rodajas/img3.jpg,individual,zanahoria,En rodajas,normal,,Zanahoria/En rodajas#1,train,
+Zanahoria/En rodajas/img4.jpg,individual,zanahoria,En rodajas,normal,,Zanahoria/En rodajas#1,train,
+Zanahoria/En rodajas/img5.jpg,individual,zanahoria,En rodajas,normal,,Zanahoria/En rodajas#1,train,
+Zanahoria/En rodajas/img6.jpg,individual,zanahoria,En rodajas,normal,,Zanahoria/En rodajas#2,test,
+Zanahoria/En rodajas/img7.jpg,individual,zanahoria,En rodajas,normal,,Zanahoria/En rodajas#2,test,
+Zanahoria/En rodajas/img8.jpg,individual,zanahoria,En rodajas,normal,,Zanahoria/En rodajas#2,test,
+Zanahoria/En rodajas/img9.jpg,individual,zanahoria,En rodajas,normal,,Zanahoria/En rodajas#3,train,

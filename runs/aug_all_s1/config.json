@@ -1,0 +1,16 @@
+{
+  "run_name": "aug_all_s1",
+  "epochs": 12,
+  "batch": 16,
+  "size": 224,
+  "lr": 0.0003,
+  "freeze_epochs": 1,
+  "tex_weight": 0.5,
+  "workers": 6,
+  "seed": 1,
+  "resume": false,
+  "split_seed": 1,
+  "train_textures": null,
+  "use_aug": true,
+  "shuffle_labels": false
+}

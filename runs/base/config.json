@@ -1,0 +1,12 @@
+{
+  "run_name": "base",
+  "epochs": 40,
+  "batch": 16,
+  "size": 224,
+  "lr": 0.0003,
+  "freeze_epochs": 3,
+  "tex_weight": 0.5,
+  "workers": 2,
+  "seed": 42,
+  "resume": false
+}

@@ -1,0 +1,16 @@
+{
+  "food": [
+    "arroz",
+    "frijol",
+    "huevo",
+    "platano",
+    "pollo",
+    "zanahoria"
+  ],
+  "texture": [
+    "normal",
+    "picado",
+    "pure",
+    "triturado"
+  ]
+}

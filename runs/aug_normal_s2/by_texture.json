@@ -1,0 +1,49 @@
+{
+  "test_split": {
+    "normal": {
+      "food_acc": 1.0,
+      "n": 19
+    },
+    "picado": {
+      "food_acc": 0.0,
+      "n": 2
+    },
+    "pure": {
+      "food_acc": 0.0,
+      "n": 3
+    },
+    "triturado": {
+      "food_acc": 0.0,
+      "n": 2
+    }
+  },
+  "unseen_all_splits": {
+    "picado": {
+      "food_acc": 0.0,
+      "n": 93
+    },
+    "pure": {
+      "food_acc": 0.0,
+      "n": 94
+    },
+    "triturado": {
+      "food_acc": 0.0,
+      "n": 71
+    }
+  },
+  "unseen_test_split_only": {
+    "picado": {
+      "food_acc": 0.0,
+      "n": 2
+    },
+    "pure": {
+      "food_acc": 0.0,
+      "n": 3
+    },
+    "triturado": {
+      "food_acc": 0.0,
+      "n": 2
+    }
+  },
+  "unseen_overall_food_acc": 0.0
+}

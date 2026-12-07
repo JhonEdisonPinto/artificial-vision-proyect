@@ -1,0 +1,20 @@
+{
+  "test_split": {
+    "normal": {
+      "food_acc": 0.95,
+      "n": 20
+    },
+    "picado": {
+      "food_acc": 1.0,
+      "n": 2
+    },
+    "pure": {
+      "food_acc": 1.0,
+      "n": 3
+    },
+    "triturado": {
+      "food_acc": 0.3333333333333333,
+      "n": 3
+    }
+  }
+}

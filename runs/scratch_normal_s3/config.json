@@ -1,0 +1,19 @@
+{
+  "run_name": "scratch_normal_s3",
+  "epochs": 40,
+  "batch": 16,
+  "size": 224,
+  "lr": 0.001,
+  "freeze_epochs": 0,
+  "tex_weight": 0.0,
+  "workers": 6,
+  "seed": 3,
+  "resume": false,
+  "split_seed": 3,
+  "train_textures": [
+    "normal"
+  ],
+  "arch": "scratch",
+  "use_aug": true,
+  "shuffle_labels": false
+}

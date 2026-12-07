@@ -1,0 +1,16 @@
+{
+  "run_name": "exp_normal_s2",
+  "epochs": 40,
+  "batch": 16,
+  "size": 224,
+  "lr": 0.0003,
+  "freeze_epochs": 3,
+  "tex_weight": 0.0,
+  "workers": 2,
+  "seed": 2,
+  "resume": false,
+  "split_seed": 2,
+  "train_textures": [
+    "normal"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "metrics": {
+    "food_acc": 0.15384615384615385,
+    "food_f1": 0.13888888888888887,
+    "tex_acc": 0.5769230769230769,
+    "tex_f1": 0.2509157509157509
+  },
+  "food": {
+    "arroz": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 3.0
+    },
+    "frijol": {
+      "precision": 0.25,
+      "recall": 0.125,
+      "f1-score": 0.16666666666666666,
+      "support": 8.0
+    },
+    "huevo": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 6.0
+    },
+    "platano": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "pollo": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 5.0
+    },
+    "zanahoria": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "accuracy": 0.15384615384615385,
+    "macro avg": {
+      "precision": 0.125,
+      "recall": 0.1875,
+      "f1-score": 0.13888888888888887,
+      "support": 26.0
+    },
+    "weighted avg": {
+      "precision": 0.1346153846153846,
+      "recall": 0.15384615384615385,
+      "f1-score": 0.1282051282051282,
+      "support": 26.0
+    }
+  },
+  "texture": {
+    "normal": {
+      "precision": 0.7,
+      "recall": 0.7368421052631579,
+      "f1-score": 0.717948717948718,
+      "support": 19.0
+    },
+    "picado": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "pure": {
+      "precision": 0.25,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.2857142857142857,
+      "support": 3.0
+    },
+    "triturado": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "accuracy": 0.5769230769230769,
+    "macro avg": {
+      "precision": 0.2375,
+      "recall": 0.2675438596491228,
+      "f1-score": 0.2509157509157509,
+      "support": 26.0
+    },
+    "weighted avg": {
+      "precision": 0.5403846153846154,
+      "recall": 0.5769230769230769,
+      "f1-score": 0.557621865314173,
+      "support": 26.0
+    }
+  }
+}

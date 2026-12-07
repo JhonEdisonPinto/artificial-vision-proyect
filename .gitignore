@@ -1,0 +1,14 @@
+# entorno y cachés
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# datos (muy pesados o con licencias propias): se entregan aparte
+data_raw/
+data_proc/
+data_ext/
+*.zip
+
+# pesos y registros de entrenamiento (se regeneran con el cuaderno 2)
+*.pt
+runs/logs/

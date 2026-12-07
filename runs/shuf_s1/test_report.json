@@ -1,0 +1,98 @@
+{
+  "metrics": {
+    "food_acc": 0.25,
+    "food_f1": 0.1865079365079365,
+    "tex_acc": 0.32142857142857145,
+    "tex_f1": 0.1323529411764706
+  },
+  "food": {
+    "arroz": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "frijol": {
+      "precision": 0.3333333333333333,
+      "recall": 0.25,
+      "f1-score": 0.2857142857142857,
+      "support": 8.0
+    },
+    "huevo": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 6.0
+    },
+    "platano": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "pollo": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 5.0
+    },
+    "zanahoria": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "accuracy": 0.25,
+    "macro avg": {
+      "precision": 0.19444444444444445,
+      "recall": 0.18055555555555558,
+      "f1-score": 0.1865079365079365,
+      "support": 28.0
+    },
+    "weighted avg": {
+      "precision": 0.2738095238095238,
+      "recall": 0.25,
+      "f1-score": 0.2602040816326531,
+      "support": 28.0
+    }
+  },
+  "texture": {
+    "normal": {
+      "precision": 0.6,
+      "recall": 0.47368421052631576,
+      "f1-score": 0.5294117647058824,
+      "support": 19.0
+    },
+    "picado": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "pure": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "triturado": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "accuracy": 0.32142857142857145,
+    "macro avg": {
+      "precision": 0.15,
+      "recall": 0.11842105263157894,
+      "f1-score": 0.1323529411764706,
+      "support": 28.0
+    },
+    "weighted avg": {
+      "precision": 0.40714285714285714,
+      "recall": 0.32142857142857145,
+      "f1-score": 0.3592436974789916,
+      "support": 28.0
+    }
+  }
+}

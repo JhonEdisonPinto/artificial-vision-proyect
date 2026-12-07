@@ -1,0 +1,29 @@
+Arroz/img3.jpg
+Arroz/img4.jpg
+Arroz/img5.jpg
+Frijol/Grano/img12.jpg
+Frijol/Grano/img13.jpg
+Frijol/Grano/img14.jpg
+Frijol/Licuado/img3.jpg
+Frijol/Licuado/img4.jpg
+Frijol/Licuado/img5.jpg
+Frijol/Sopa/img3.jpg
+Frijol/Sopa/img4.jpg
+Frijol/Sopa/img5.jpg
+Huevo/Entero/img3.jpg
+Huevo/Entero/img4.jpg
+Huevo/Entero/img5.jpg
+Huevo/Revuelto/img1.jpg
+Huevo/Revuelto/img2.jpg
+Huevo/Tortilla/img1.jpg
+Huevo/Tortilla/img2.jpg
+Platano/Maduro/Rodajas/img3.jpg
+Platano/Maduro/Rodajas/img4.jpg
+Platano/Maduro/Rodajas/img5.jpg
+Pollo/Desmechado/img12.jpg
+Pollo/Desmechado/img13.jpg
+Pollo/Filete de pollo/img1.jpg
+Pollo/Filete de pollo/img2.jpg
+Zanahoria/En rodajas/img6.jpg
+Zanahoria/En rodajas/img7.jpg
+Zanahoria/En rodajas/img8.jpg
